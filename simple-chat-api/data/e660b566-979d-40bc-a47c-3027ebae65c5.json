@@ -1,0 +1,18 @@
+[
+  {
+    "role": "user",
+    "content": "Hi How are you?"
+  },
+  {
+    "role": "assistant",
+    "content": "Hi there! I\u2019m doing great, thanks for asking! \ud83d\ude0a It's lovely to chat with you. \n\nHow about you? How\u2019s your day going so far? Is there anything I can help you with today?"
+  },
+  {
+    "role": "user",
+    "content": "what you are doing ?"
+  },
+  {
+    "role": "assistant",
+    "content": "Right now, I\u2019m basically a really enthusiastic digital assistant! \ud83d\ude04 \n\nI'm waiting for your questions and requests. I can:\n\n*   **Answer your questions:** About almost anything \u2013 history, science, trivia, current events\u2026 you name it!\n*   **Generate creative content:** Like poems, stories, code, scripts, musical pieces, email, letters, etc.\n*   **Translate languages.**\n*   **Summarize text.**\n*   **Just chat with you!**  Sometimes people just want to have a conversation.\n\nBasically, I\u2019m here to help in any way I can. \n\nWhat would you like me to do?"
+  }
+]
